@@ -94,7 +94,7 @@ This system serves multiple stakeholders in the healthcare ecosystem:
 *All 9 automated validation checks passing*
 
 ### Analytics Results
-<img src="https://github.com/Vital-Ahishakiye/ehealth-data-pipeline/blob/main/docs/images/record-counts.png" alt="Query Results" width="600" height="400"/>
+<img src="https://github.com/illuisionist/Clinical-Decision-Support-Data-Pipeline/edit/main/docs/images/record-counts.png" alt="Query Results" width="600" height="400"/>
 
 *Sample business intelligence query output*
 
